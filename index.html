@@ -911,9 +911,17 @@
     max-width: 9ch;
   }
 
-  .contact-section .button--outline {
-    color: #fff;
-    border-color: #fff;
+  /* Courriel sous les boutons. overflow-wrap évite de déborder sur petit écran. */
+  .email-link {
+    display: inline-block;
+    margin-top: 22px;
+    font-weight: 800;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+    text-underline-offset: 4px;
+  }
+  .email-link:hover {
+    color: var(--orange-light);
   }
   .contact-grid {
     display: grid;
@@ -1349,7 +1357,8 @@
         <div class="contact-grid">
           <div>
             <a class="phone-number" href="tel:+14388143231">(438) 814-3231</a>
-            <div class="cta-buttons"><a class="button" href="tel:+14388143231">Appeler maintenant</a><a class="button button--outline" href="https://rayant.me/">rayant.me</a></div>
+            <div class="cta-buttons"><a class="button" href="tel:+14388143231">Appeler maintenant</a></div>
+            <a class="email-link" href="mailto:conceptionwebquebec@rayant.me">conceptionwebquebec@rayant.me</a>
           </div>
           <div>
             <div class="opening-hours" id="opening-hours" aria-label="Heures d’ouverture">
